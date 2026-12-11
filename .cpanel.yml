@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/evolimitedllc/public_html/
+    - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp *.html robots.txt sitemap.xml .htaccess $DEPLOYPATH
